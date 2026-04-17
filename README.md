@@ -1,4 +1,4 @@
-# tor-server-local
+# ttor-server-relay
 Container servidor  tor local
 
 Proxy SOCKS (uso geral)
