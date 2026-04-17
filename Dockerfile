@@ -13,7 +13,6 @@
 #
 
 FROM debian:bookworm-slim
-
 LABEL author="Frederico Matos"
 LABEL mail="fredibs.cell@gmail.com"
 LABEL organization="fredibs/f-tech_lab"
